@@ -1,0 +1,10 @@
+[
+    {
+        "tarefa": "Estudar IA",
+        "concluida": true
+    },
+    {
+        "tarefa": "estudar para prova de IA",
+        "concluida": false
+    }
+]

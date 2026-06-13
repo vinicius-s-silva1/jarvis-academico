@@ -4,20 +4,20 @@ import gradio as gr
 from tools import executar_ferramenta
 
 client = OpenAI(
-    base_url='https://llm.liaufms.org/v1/gemma-3-12b-it',
-    api_key='Cxt2ftLF7d3mHS2JdiFqB-eSDAQeZvFATPXPs02lV9A'
+    base_url='https://llm.liaufms.org/v1/qwen2-5-14b-instruct-awq',
+    api_key='REIkURcI7rTTqsTwlJi8MrgnKFw0iqky7Ezh7hH-l-k'
 )
 
 def perguntar_gemma(pergunta):
 
     resp = client.chat.completions.create(
-        model='google/gemma-3-12b-it',
+        model='Qwen/Qwen2.5-14B-Instruct-AWQ',
         messages=[
             {
                 'role': 'user',
-                'content': pergunta
+                'content': 'Hi'
             }
-        ]
+        ],
     )
 
     return resp.choices[0].message.content
@@ -43,13 +43,13 @@ Pergunta do usuário:
 """
 
     resp = client.chat.completions.create(
-        model='google/gemma-3-12b-it',
+        model='Qwen/Qwen2.5-14B-Instruct-AWQ',
         messages=[
             {
                 'role': 'user',
-                'content': prompt
+                'content': 'Hi'
             }
-        ]
+        ],
     )
 
     return resp.choices[0].message.content

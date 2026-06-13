@@ -1,0 +1,47 @@
+ANÁLISE DE ERROS
+
+# Falha 1
+
+Tipo:
+Recuperação de informação (RAG)
+
+Descrição:
+Em algumas consultas o sistema recupera trechos pouco relacionados à pergunta realizada pelo usuário.
+
+Causa:
+Os documentos possuem conteúdos variados e alguns termos aparecem em mais de um material.
+
+Possível solução:
+Aumentar a qualidade dos documentos e ajustar a estratégia de recuperação para melhorar a relevância dos trechos encontrados.
+
+----------------------------------------------------------------------------
+
+# Falha 2
+
+Tipo:
+Geração de resposta
+
+Descrição:
+Em alguns testes a resposta gerada pela LLM foi muito curta ou superficial.
+
+Causa:
+O modelo pode interpretar a pergunta de forma limitada ou receber pouco contexto recuperado pelo RAG.
+
+Possível solução:
+Melhorar os prompts utilizados e aumentar a quantidade de contexto enviado ao modelo.
+
+----------------------------------------------------------------------------
+
+# Falha 3
+
+Tipo:
+Ambiguidade na intenção do usuário
+
+Descrição:
+Em algumas perguntas mais genéricas, o sistema pode escolher uma ferramenta que não corresponde exatamente ao que o usuário esperava.
+
+Causa:
+A decisão da ferramenta depende da interpretação da LLM. Quando a pergunta é vaga, como "me ajude a estudar", ela pode não identificar claramente se deve usar RAG, tarefas, agenda ou planejamento.
+
+Possível solução:
+Melhorar o prompt do roteador de ferramentas e orientar o usuário a fazer perguntas mais específicas.

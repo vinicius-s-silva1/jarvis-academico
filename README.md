@@ -172,3 +172,33 @@ python app.py
 -Busca em múltiplos PDFs
 -Registro de logs
 -Integração entre materiais e tarefas
+
+----------------------------------------------------------------------------
+
+# Trabalho 2:
+
+Nesta etapa foram adicionadas funcionalidades voltadas ao planejamento de estudos e apoio ao aprendizado do usuário.
+
+## 3.4 Planejamento de Estudos
+
+Foi adicionada a ferramenta 'planejar_estudos', que combina informações da agenda, tarefas e materiais recuperados pelo RAG para montar um plano simples de estudos.
+
+Exemplo de uso:
+"Monte um plano de estudos para a prova de IA"
+
+## Melhorias de Aprendizado
+# Foram adicionadas duas funcionalidades voltadas ao aprendizado:
+-Geração de exercícios:
+A ferramenta gerar_exercicios utiliza os materiais recuperados pelo RAG para gerar questões objetivas e discursivas sobre o conteúdo.
+
+Exemplo:
+"Gere exercícios sobre machine learning"
+
+# Active Recall
+-A ferramenta active_recall propõe perguntas abertas para o estudante responder antes de receber a correção, ajudando na revisão ativa do conteúdo.
+
+Exemplo:
+"Faça active recall sobre inteligência artificial"
+
+# Observação sobre a API
+-Durante o desenvolvimento do Trabalho 2, o endpoint da API foi alterado pelo professor. O projeto foi atualizado para o novo endpoint informado, porém os testes retornaram erro 401 - Invalid API token. Por isso, as novas funcionalidades foram implementadas no código, mas dependem da liberação de um token válido para execução completa.

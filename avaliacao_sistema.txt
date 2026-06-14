@@ -1,0 +1,130 @@
+AVALIAÇÃO DO SISTEMA
+
+Pergunta 1:
+O que é Inteligência Artificial?
+
+Documento recuperado:
+Apostila_Inteligência_Artificial.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 2:
+O que é Machine Learning?
+
+Documento recuperado:
+Aprendizado-de-Maquina-Machine-Learning.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 3:
+Explique mineração de dados.
+
+Documento recuperado:
+Mineracao_de_Dados-AntonioBraz.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 4:
+O que é banco de dados?
+
+Documento recuperado:
+intro_bd.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 5:
+Explique redes de computadores.
+
+Documento recuperado:
+Apostila_Redes1_Beta.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 6:
+O que é Engenharia de Software?
+
+Documento recuperado:
+Material_Didatico-Engenharia_Software.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 7:
+O que é regressão logística?
+
+Documento recuperado:
+Aprendizado-de-Maquina-Machine-Learning.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 8:
+O que são embeddings?
+
+Documento recuperado:
+Apostila_Inteligência_Artificial.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 9:
+O que é estatística aplicada ao aprendizado de máquina?
+
+Documento recuperado:
+Estatistica_aprendizado.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada
+
+
+Pergunta 10:
+Resuma o conteúdo sobre Python.
+
+Documento recuperado:
+intro_ao_python.pdf
+
+Resposta:
+Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+
+Classificação:
+Não avaliada

@@ -202,3 +202,6 @@ Exemplo:
 
 # Observação sobre a API
 -Durante o desenvolvimento do Trabalho 2, o endpoint da API foi alterado pelo professor. O projeto foi atualizado para o novo endpoint informado, porém os testes retornaram erro 401 - Invalid API token. Por isso, as novas funcionalidades foram implementadas no código, mas dependem da liberação de um token válido para execução completa.
+
+## Vídeo de Apresentação
+O vídeo de apresentação do projeto está disponível em: https://www.youtube.com/watch?v=nt999xCnSdk

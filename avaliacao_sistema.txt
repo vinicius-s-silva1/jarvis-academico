@@ -7,7 +7,7 @@ Documento recuperado:
 Apostila_Inteligência_Artificial.pdf
 
 Resposta:
-Não foi possível validar a resposta final devido à indisponibilidade da API durante os testes.
+A Inteligência Artificial (IA) refere-se à criação de sistemas e máquinas capazes de realizar tarefas que requerem inteligência humana. Isso pode incluir a capacidade de aprender, resolver problemas, usar linguagem natural, reconhecer padrões e tomar decisões. A IA abrange uma série de subcampos, incluindo aprendizado de máquina, visão computacional, processamento do linguagem natural e robótica, entre outros. O objetivo da IA é criar programas ou dispositivos que possam pensar, aprender e agir de maneira semelhante ao ser humano, mas também ir além das limitações humanas em certos aspectos.
 
 Classificação:
 Não avaliada

@@ -188,13 +188,13 @@ Exemplo de uso:
 
 ## Melhorias de Aprendizado
 # Foram adicionadas duas funcionalidades voltadas ao aprendizado:
--Geração de exercícios:
+## Geração de exercícios:
 A ferramenta gerar_exercicios utiliza os materiais recuperados pelo RAG para gerar questões objetivas e discursivas sobre o conteúdo.
 
 Exemplo:
 "Gere exercícios sobre machine learning"
 
-# Active Recall
+## Active Recall
 -A ferramenta active_recall propõe perguntas abertas para o estudante responder antes de receber a correção, ajudando na revisão ativa do conteúdo.
 
 Exemplo:

@@ -205,3 +205,5 @@ Exemplo:
 
 ## Vídeo de Apresentação
 O vídeo de apresentação do projeto está disponível em: https://www.youtube.com/watch?v=nt999xCnSdk
+
+Vídeo complementar (API corrigida e avaliação do sistema): https://www.youtube.com/watch?v=IDhHsHcPJEs
